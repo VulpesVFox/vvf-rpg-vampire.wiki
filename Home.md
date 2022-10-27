@@ -3,7 +3,7 @@ This is gonna be my first published Origin
 
 ##  :baby_bottle: Newborn
 
-### Able to Evolve, when reaching LVL 50
+Able to Evolve, when reaching LVL 50
 
 :purple_heart: Bloodsucking
 
