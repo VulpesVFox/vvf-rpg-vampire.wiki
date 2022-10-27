@@ -1,4 +1,4 @@
-## Blood Hunter
+# Blood Hunter
 
 ### Magic-type
 
