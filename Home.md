@@ -3,7 +3,7 @@ This is gonna be my first published Origin
 
 ## Newborn
 
-Able to Evolve, when reaching LVL 50
+### Able to Evolve, when reaching LVL 50
 
 :purple_heart: Bloodsucking
 
@@ -29,7 +29,7 @@ Your Vampiric powers are new to you, so you don't know how to control them prope
          
 ## Berserker
 
-Damage-type
+### Damage-type
 
 :purple_heart: Rage Form
 
@@ -47,7 +47,7 @@ You can consume the blood of raw meat, but its not very saturating
 
 ## Blood Hunter
 
-Magic-type
+### Magic-type
 
 :purple_heart: Cursing Sacrifice
 
@@ -63,7 +63,7 @@ You've learned how to store excess blood and use it later for your powers
 
 ## Blood Knight
 
-Tank-type
+### Tank-type
 
 :purple_heart: Blood Sacrifice
 
