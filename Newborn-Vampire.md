@@ -4,6 +4,7 @@ This is gonna be my first published Origin
 ## Newborn
 
 :purple_heart: Evolve
+
 At LVL 50, you will be given the option to specialize in Damage, Magic or Defense
 
 :purple_heart: Bloodsucking
