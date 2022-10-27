@@ -7,7 +7,7 @@ This is gonna be my first published Origin
 
 At LVL 50, you will be given the option to specialize in [Damage](https://github.com/VulpesVFox/vvf-rpg-vampire/wiki/Berserker), [Magic](https://github.com/VulpesVFox/vvf-rpg-vampire/wiki/Blood-Hunter) or [Defense](https://github.com/VulpesVFox/vvf-rpg-vampire/wiki/Blood-Knight)
 
-[Defense](Blood Knight)
+[Defense](Blood_Knight)
 
 :purple_heart: Bloodsucking
 
