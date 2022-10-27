@@ -5,7 +5,7 @@ This is gonna be my first published Origin
 
 :purple_heart: Evolve
 
-At LVL 50, you will be given the option to specialize in [Damage](Berserker), [Magic](Blood_Hunter) or [Defense](Blood_Knight)
+At LVL 50, you will be given the option to specialize in [Damage | Berserker](Berserker), [Magic | Blood Hunter](Blood_Hunter) or [Defense | Blood Knight](Blood_Knight)
 
 :purple_heart: Bloodsucking
 
