@@ -1,7 +1,7 @@
 # RPG Vampire
 This is gonna be my first published Origin
 
-##  :baby_bottle: Newborn
+## Newborn
 
 Able to Evolve, when reaching LVL 50
 
@@ -27,9 +27,9 @@ Your Vampiric powers are new to you, so you don't know how to control them prope
 
 :heart: 
          
-## :axe:  Berserker
+## Berserker
 
-### Damage-type
+Damage-type
 
 :purple_heart: Rage Form
 
@@ -45,9 +45,9 @@ You've learned how to store excess blood and use it later for your powers
 
 You can consume the blood of raw meat, but its not very saturating
 
-## :star_of_david: Blood Hunter
+## Blood Hunter
 
-### Magic-type
+Magic-type
 
 :purple_heart: Cursing Sacrifice
 
@@ -61,9 +61,9 @@ You can sacrifice your Blood to inflict 1 curse at a time onto a target for a li
 You've learned how to store excess blood and use it later for your powers
 
 
-## :shield: Blood Knight
+## Blood Knight
 
-### Tank-type
+Tank-type
 
 :purple_heart: Blood Sacrifice
 
