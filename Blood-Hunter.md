@@ -4,13 +4,13 @@
 
 :purple_heart: Cursing Sacrifice
 
-You can sacrifice your Blood to inflict 1 curse onto a target, such as;
+You can sacrifice your Blood to inflict 1 curse onto a target, sneak to target yourself. These Curses include:
 
 - Curse of Undead - The cursed starts to burn in the sun and instant damage/health potions work reversed while Smite is effective on them
 
-- Curse of Exposure - The cursed gets 5% more damage and armor is less effective
+- Curse of Exposure - The cursed takes 10% more damage and armor is less effective
 
-:green_heart: 
+- Curse of Tears -
 
 :green_heart: Experienced
 
