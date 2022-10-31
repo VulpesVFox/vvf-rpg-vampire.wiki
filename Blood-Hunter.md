@@ -6,11 +6,11 @@
 
 You can sacrifice your Blood to inflict 1 curse onto a target, sneak to target yourself. These Curses include:
 
-- Curse of Undead - The cursed starts to burn in the sun and instant damage/health potions work reversed while Smite is effective on them
+- Curse of Undead - The cursed obtains the traits of an undead
 
-- Curse of Exposure - The cursed takes 10% more damage and armor is less effective
+- Curse of 
 
-- Curse of Tears -
+- Curse of Moisture - The cursed will be enclosed into a thin layer of Water
 
 :green_heart: Experienced
 
