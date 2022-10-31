@@ -11,8 +11,7 @@ You can sacrifice your Blood to inflict 1 curse onto a target, sneak to target y
 - Curse of 
 
 - Curse of Moisture - The cursed will be enclosed into a thin layer of Water
-
-Hydrophobic creatures get damaged, aquatic creatures can breathe and undead creatures don't burn
+1. Hydrophobic creatures get damaged, aquatic creatures can breathe and undead creatures don't burn
 
 :green_heart: Experienced
 
