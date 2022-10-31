@@ -6,12 +6,17 @@
 
 You can sacrifice your Blood to inflict 1 curse onto a target, sneak to target yourself. These Curses include:
 
-- Curse of Undead - The cursed obtains the traits of an undead
+#### \- Curse of Undead -
+> The cursed obtains the traits of an undead
 
-- Curse of 
+#### \- Curse of 
+> 
 
-- Curse of Moisture - The cursed will be enclosed into a thin layer of Water
-1. Hydrophobic creatures get damaged, aquatic creatures can breathe and undead creatures don't burn
+#### \- Curse of Moisture -
+
+> The cursed will be enclosed into a thin layer of Water
+
+Hydrophobic creatures get damaged, aquatic creatures can breathe and undead creatures don't burn
 
 :green_heart: Experienced
 
