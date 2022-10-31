@@ -9,6 +9,8 @@ You can sacrifice your Blood to inflict 1 curse onto a target, sneak to target y
 #### \- Curse of Undead -
 > The cursed obtains the traits of an undead
 
+Creatures burn in the sun, Instant Damage/Health work reversed, Poison and Regeneration are ineffective, while Smite works way better against them
+
 #### \- Curse of 
 > 
 
