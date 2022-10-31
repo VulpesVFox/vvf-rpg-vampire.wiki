@@ -15,7 +15,7 @@ You can bite creatures to consume their Blood, which heals and saturates you, wh
 
 :green_heart: Vampiric Body
 
-You are walking faster, deal 1 more damage and have a natural regeneration above 7,5 Hearts
+You are walking faster, deal 1 more damage and have a natural regeneration above 6 Hearts
 
 :yellow_heart: Undead
 
