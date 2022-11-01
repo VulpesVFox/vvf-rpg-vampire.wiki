@@ -34,7 +34,7 @@ You can consume the blood of raw meat, but its not very saturating
 
 \+ Undead are neutral to you
 
-\- You start burning when under the sun. When you are in your Rage Form, you instead consume blood
+\- You start burning when under the sun, can be negated by switching to your Rage Form, in which you consume blood instead
 
 = Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective
 
