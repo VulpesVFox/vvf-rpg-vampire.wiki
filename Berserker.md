@@ -4,9 +4,12 @@
 
 :purple_heart: Rage Form
 
-\+ Your physical powers are getting multiplied, which makes you faster, jump higher, deal more damage and obtaining Blood by killing
+\+ Your physical powers are getting multiplied, which makes you faster, jump higher, deal more damage and immune to knockback
 
 \- You cannot regenerate naturally, but instead heal by killing
+
+\- Drains blood while activated
+
 
 :green_heart: Experienced
 
