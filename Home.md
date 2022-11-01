@@ -37,4 +37,6 @@ Your Vampiric powers are new to you, so you don't know how to control them prope
 
 :heart: Uninvited
 
-You can't open Doors and Trapdoors
+Vampires are known to be unable to enter the home of others, which now also applies to you, meaning you can't open any Doors or Trapdoors
+
+:heart: 
