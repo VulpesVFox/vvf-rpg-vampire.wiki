@@ -14,6 +14,8 @@ Creatures burn in the sun, Instant Damage/Health work reversed, Poison and Regen
 #### \- Curse of Silence -
 > The cursed becomes unable to speak and making sound on its own
 
+Players can't open the chat, creatures don't make sounds
+
 #### \- Curse of Moisture -
 
 > The cursed will be enclosed into a thin layer of Water
