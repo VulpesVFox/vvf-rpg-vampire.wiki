@@ -39,3 +39,5 @@ You can consume the blood of raw meat, but its not very saturating
 = Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective
 
 ***
+
+:heart: 
