@@ -11,8 +11,8 @@ You can sacrifice your Blood to inflict 1 curse onto a target, sneak to target y
 
 Creatures burn in the sun, Instant Damage/Health work reversed, Poison and Regeneration are ineffective, while Smite works way better against them
 
-#### \- Curse of 
-> 
+#### \- Curse of Silence -
+> The cursed becomes unable to speak and making sound on its own
 
 #### \- Curse of Moisture -
 
