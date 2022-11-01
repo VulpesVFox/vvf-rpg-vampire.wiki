@@ -13,9 +13,13 @@ At LVL 50, you will be given the option to specialize in [Damage](Berserker), [M
 
 You can bite creatures to consume their Blood, which heals and saturates you, while the one that you have bitten, will be damaged and disorientated.
 
+***
+
 :green_heart: Vampiric Body
 
 You are walking faster, deal 1 more damage and have a natural regeneration above 6 Hearts
+
+***
 
 :yellow_heart: Undead
 
@@ -25,6 +29,12 @@ You are walking faster, deal 1 more damage and have a natural regeneration above
 
 = Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective
 
+***
+
 :heart: Newborn
 
 Your Vampiric powers are new to you, so you don't know how to control them properly, which results in a crave for more Blood
+
+:heart: Uninvited
+
+You can't open Doors and Trapdoors
