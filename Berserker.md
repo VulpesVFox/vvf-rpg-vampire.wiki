@@ -14,6 +14,17 @@ You can bite creatures to consume their Blood, which heals and saturates you, wh
 
 \- Drains blood while activated
 
+:green_heart: Vampiric Body
+
+You are walking faster, deal 1 more damage and have a natural regeneration above 6 Hearts
+
+:yellow_heart: Undead
+
+\+ Undead are neutral to you
+
+\- You start burning when under the sun
+
+= Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective
 
 :green_heart: Experienced
 
