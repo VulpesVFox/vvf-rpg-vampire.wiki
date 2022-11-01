@@ -2,6 +2,10 @@
 
 ### Damage-type
 
+:purple_heart: Bloodsucking
+
+You can bite creatures to consume their Blood, which heals and saturates you, while the one that you have bitten, will be damaged and disorientated.
+
 :purple_heart: Rage Form
 
 \+ Your physical powers are getting multiplied, which makes you faster, jump higher, deal more damage and immune to knockback
