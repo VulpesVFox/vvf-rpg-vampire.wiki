@@ -14,20 +14,28 @@ You can bite creatures to consume their Blood, which heals and saturates you, wh
 
 \- Drains blood while activated
 
-===
+***
 
 :green_heart: Vampiric Body
 
 You are walking faster, deal 1 more damage and have a natural regeneration above 6 Hearts
 
-===
+:green_heart: Experienced
+
+You've learned how to store excess blood and use it later for your powers
+
+:green_heart: Predator
+
+You can consume the blood of raw meat, but its not very saturating
+
+***
 
 :yellow_heart: Undead
 
 \+ Undead are neutral to you
 
-\- You start burning when under the sun
+\- You start burning when under the sun. When you are in your Rage Form, you instead consume blood
 
 = Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective
 
-===
+***
