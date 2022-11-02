@@ -17,26 +17,32 @@ You can bite creatures to consume their Blood, which heals and saturates you, wh
 
 :green_heart: Vampiric Body
 
-You are walking faster, deal 1 more damage and have a natural regeneration above 6 Hearts
+You are walking faster, deal 1 more damage and have a natural regeneration above 6 Hearts.
 
 ***
 
 :yellow_heart: Undead
 
-\+ Undead are neutral to you
+\+ Undead are neutral to you.
 
-\- You start burning when under the sun
+\- You start burning when under the sun.
 
-= Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective
+= Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective.
 
 ***
 
 :heart: Newborn
 
-Your Vampiric powers are new to you, so you don't know how to control them properly, which results in a crave for more Blood
+Your Vampiric powers are new to you, so you don't know how to control them properly, which results in a crave for more Blood.
 
 :heart: Uninvited
 
-Vampires are known to be unable to enter the home of others, which now also applies to you, meaning you can't open any Doors or Trapdoors
+Vampires are known to be unable to enter the home of others, which now also applies to you, meaning you can't open any Doors or Trapdoors.
 
-:heart: 
+:heart: Stake phobia
+
+As most other Vampires are, you are now also vulnerable to wooden weapons, especially wooden swords.
+
+:heart: Holy Water
+
+You can't cross flowing water, since it's believed, that it prevents unholy creatures such as Vampires from crossing these waters.
