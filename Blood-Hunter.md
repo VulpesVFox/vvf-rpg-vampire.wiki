@@ -24,4 +24,16 @@ Hydrophobic creatures get damaged, aquatic creatures can breathe and undead crea
 
 :green_heart: Experienced
 
-You've learned how to store excess blood and use it later for your powers
+You've learned how to store excess blood and use it later for your powers. You also learned how to cross flowing water, thanks to magic.
+
+***
+
+***
+
+:heart: Uninvited
+
+Vampires are known to be unable to enter the home of others, which now also applies to you, meaning you can't open any Doors or Trapdoors.
+
+:heart: Stake phobia
+
+As most other Vampires are, you are now also vulnerable to wooden weapons, especially wooden swords.
