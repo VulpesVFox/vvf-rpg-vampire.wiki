@@ -22,7 +22,7 @@ You are walking faster, deal 1 more damage and have a natural regeneration above
 
 :green_heart: Experienced
 
-You've learned how to store excess blood and use it later for your powers
+You've learned how to store excess blood and use it later for your powers, while also be able to open doors and trapdoors with brute force again
 
 :green_heart: Predator
 
@@ -40,4 +40,10 @@ You can consume the blood of raw meat, but its not very saturating
 
 ***
 
-:heart: 
+:heart: Stake phobia
+
+As most other Vampires are, you are now also vulnerable to wooden weapons, especially wooden swords.
+
+:heart: Holy Water
+
+You can't cross flowing water, since it's believed, that it prevents unholy creatures such as Vampires from crossing these waters.
