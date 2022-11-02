@@ -22,11 +22,25 @@ Players can't open the chat, creatures don't make sounds
 
 Hydrophobic creatures get damaged, aquatic creatures can breathe and undead creatures don't burn
 
+***
+
+:green_heart: Vampiric Body
+
+You are walking faster, deal 1 more damage and have a natural regeneration above 6 Hearts
+
 :green_heart: Experienced
 
 You've learned how to store excess blood and use it later for your powers. You also learned how to cross flowing water, thanks to magic.
 
 ***
+
+:yellow_heart: Undead
+
+\+ Undead are neutral to you
+
+\- You start burning when under the sun, can be negated by switching to your Rage Form, in which you consume blood instead
+
+= Instant Damage and Instant Health are working reversed, while you are immune to poison and regeneration, while Smite also is effective
 
 ***
 
