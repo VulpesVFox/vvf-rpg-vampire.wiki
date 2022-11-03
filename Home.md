@@ -1,4 +1,5 @@
-# RPG VampireI would love to get some Feedback on this and I'm already planning on making more Origins that have a similar concept, while also being compatible with each other. So if you got any Ideas, DM me on Discord;
+# RPG Vampire
+I would love to get some Feedback on this and I'm already planning on making more Origins that have a similar concept, while also being compatible with each other. So if you got any Ideas, DM me on Discord;
 
 Vulpes[Dev]#4869
 
